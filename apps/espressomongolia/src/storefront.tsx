@@ -21,6 +21,14 @@ const featuredProducts = [
   ...heroProducts,
   { id: 894306, light: 'teal' },
   { id: 933417, light: 'peach' },
+  { id: 570077, light: 'peach' },
+  { id: 571437, light: 'rose' },
+  { id: 855428, light: 'teal' },
+  { id: 933416, light: 'gold' },
+  { id: 568506, light: 'gold' },
+  { id: 796056, light: 'rose' },
+  { id: 698251, light: 'teal' },
+  { id: 784215, light: 'peach' },
 ] as const;
 type ProductLight = (typeof featuredProducts)[number]['light'];
 
