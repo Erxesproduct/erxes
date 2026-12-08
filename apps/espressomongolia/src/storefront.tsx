@@ -12,7 +12,17 @@ import {
 
 type Add = (id: number) => void;
 
-const featuredIds = [570793, 571429, 894306, 933417];
+const heroProducts = [
+  { id: 570793, light: 'gold', name: 'Volluto' },
+  { id: 571429, light: 'rose', name: 'Love Spell' },
+] as const;
+
+const featuredProducts = [
+  ...heroProducts,
+  { id: 894306, light: 'teal' },
+  { id: 933417, light: 'peach' },
+] as const;
+type ProductLight = (typeof featuredProducts)[number]['light'];
 
 export function Brand(): ReactElement {
   return (
@@ -39,10 +49,32 @@ export function Home({ add }: { add: Add }): ReactElement {
           </div>
           <div className="hero-visual">
             <img className="hero-photo" src={photo(933416)} alt="Дулаан гэрэлтэй ширээн дээр хундагатай эспрессо" fetchPriority="high" />
-            <a className="hero-candle" href="/products/571429">
-              <img src={photo(571429)} alt="" />
-              <span>Love Spell<small>Лаа</small></span><IconArrowUpRight size={15} />
-            </a>
+            <div className="hero-products">
+              {heroProducts.map(({ id, light, name }) => {
+                const product = productsById.get(id);
+                return product && (
+                  <a className="hero-product" key={id} href={productLink(product)} data-light={light}>
+                    <span className="hero-product-image"><img src={photo(id)} alt="" /></span>
+                    <span>{name}<small>{money(price(product))}</small></span>
+                    <IconArrowUpRight size={15} aria-hidden="true" />
+                  </a>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      </section>
+      <section className="featured" aria-labelledby="featured-title">
+        <div className="shell">
+          <div className="section-heading">
+            <h2 id="featured-title">Онцлох бараа</h2>
+            <a className="text-link" href="/products">Каталог үзэх <IconArrowRight size={19} /></a>
+          </div>
+          <div className="product-grid">
+            {featuredProducts.map(({ id, light }) => {
+              const product = productsById.get(id);
+              return product && <ProductCard key={id} product={product} add={add} light={light} />;
+            })}
           </div>
         </div>
       </section>
@@ -61,20 +93,6 @@ export function Home({ add }: { add: Add }): ReactElement {
           ))}
         </div>
       </section>
-      <section className="featured" aria-labelledby="featured-title">
-        <div className="shell">
-          <div className="section-heading">
-            <h2 id="featured-title">Онцлох бараа</h2>
-            <a className="text-link" href="/products">Каталог үзэх <IconArrowRight size={19} /></a>
-          </div>
-          <div className="product-grid">
-            {featuredIds.map((id) => {
-              const product = productsById.get(id);
-              return product && <ProductCard key={id} product={product} add={add} />;
-            })}
-          </div>
-        </div>
-      </section>
       <section className="shell about" id="about">
         <img src={photo(784215)} alt="Кофе, шилэн аяга, нарны гэрэлтэй ширээ" loading="lazy" />
         <div>
@@ -91,9 +109,9 @@ function ProductPrice({ product }: { product: Product }): ReactElement {
   return <div className="product-price"><strong>{money(price(product))}</strong>{product.saleMinor !== null && <del>{money(product.priceMinor)}</del>}</div>;
 }
 
-function ProductCard({ product, add }: { product: Product; add: Add }): ReactElement {
+function ProductCard({ product, add, light }: { product: Product; add: Add; light?: ProductLight }): ReactElement {
   return (
-    <article className="product-card">
+    <article className="product-card" data-light={light}>
       <a className="product-image" href={productLink(product)} tabIndex={-1} aria-hidden="true">
         <img src={photo(product.id)} alt="" loading="lazy" />
       </a>
