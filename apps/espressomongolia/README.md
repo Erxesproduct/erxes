@@ -21,3 +21,4 @@ Open `http://127.0.0.1:4195`. Vercel builds and serves the same static `dist` ap
 - [1.1 Import categories, products and prices](docs/catalog-import.md)
 - [1.2 Configure QPay](docs/qpay.md)
 - [1.3 Configure eBarimt](docs/ebarimt.md)
+- [1.4 Configure delivery and order statuses](docs/fulfillment.md)
