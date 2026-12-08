@@ -1,0 +1,2079 @@
+{
+  "source": "https://espressomongolia.mn/products",
+  "exportDate": "2026-12-08",
+  "currency": "MNT",
+  "logoSource": "https://cdn.zochil.shop/374c8d19-9dd8-4c6c-a7d1-fa838a67f8f3.png",
+  "categories": [
+    {
+      "id": 217576,
+      "name": "Кофены дагалдах хэрэгсэл",
+      "parentId": null,
+      "group": "accessories"
+    },
+    {
+      "id": 216897,
+      "name": "Caffitaly капсул кофе-100ш",
+      "parentId": null,
+      "group": "coffee"
+    },
+    {
+      "id": 216871,
+      "name": "Лаа болон бэлэгний сет",
+      "parentId": null,
+      "group": "candles"
+    },
+    {
+      "id": 216870,
+      "name": "Цай",
+      "parentId": null,
+      "group": "tea"
+    },
+    {
+      "id": 216865,
+      "name": "Капсул кофе",
+      "parentId": null,
+      "group": "coffee"
+    },
+    {
+      "id": 216898,
+      "name": "Starbucks capsule",
+      "parentId": 216865,
+      "group": "coffee"
+    },
+    {
+      "id": 216868,
+      "name": "Vertuo capsule",
+      "parentId": 216865,
+      "group": "coffee"
+    },
+    {
+      "id": 216902,
+      "name": "40мл",
+      "parentId": 216868,
+      "group": "coffee"
+    },
+    {
+      "id": 216901,
+      "name": "80мл",
+      "parentId": 216868,
+      "group": "coffee"
+    },
+    {
+      "id": 216900,
+      "name": "150мл",
+      "parentId": 216868,
+      "group": "coffee"
+    },
+    {
+      "id": 216899,
+      "name": "230мл",
+      "parentId": 216868,
+      "group": "coffee"
+    },
+    {
+      "id": 216867,
+      "name": "Original capsule",
+      "parentId": 216865,
+      "group": "coffee"
+    },
+    {
+      "id": 216653,
+      "name": "Кофе машин",
+      "parentId": null,
+      "group": "machines"
+    },
+    {
+      "id": 216655,
+      "name": "Nespresso Vertuo machines",
+      "parentId": 216653,
+      "group": "machines"
+    },
+    {
+      "id": 216654,
+      "name": "Nespresso original machines",
+      "parentId": 216653,
+      "group": "machines"
+    }
+  ],
+  "products": [
+    {
+      "id": 933417,
+      "code": "ESPRESSO-ZOCHIL-933417",
+      "sourceSku": null,
+      "name": "Celebration coffee mug",
+      "priceMinor": 5500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/933417",
+      "imageSources": [
+        "https://cdn.zochil.shop/73ccc25c-9b67-4106-ac51-3e591be5e84e.jpg"
+      ],
+      "description": "NESPRESSO CELEBRATION coffee mug\n☕️390мл\n🍶Porcelain\n📏10.6см*8.1см\n☑️Dishwasher safe\n🏷️55’000₮\n☎️94252350"
+    },
+    {
+      "id": 933416,
+      "code": "ESPRESSO-ZOCHIL-933416",
+      "sourceSku": null,
+      "name": "Barista Mixology set",
+      "priceMinor": 16000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/933416",
+      "imageSources": [
+        "https://cdn.zochil.shop/aec4760c-625e-4a18-9435-24131d32782b.jpg",
+        "https://cdn.zochil.shop/721063b4-74ef-424a-9b70-689c67d8e1d2.jpg",
+        "https://cdn.zochil.shop/43002003-5b66-4195-8ce2-d2fecb073ce2.jpg"
+      ],
+      "description": "Nespresso Barista Mixology glass set\n📏530мл\n🏷️148’000₮ (2ш)\n☎️9425-2350"
+    },
+    {
+      "id": 894306,
+      "code": "ESPRESSO-ZOCHIL-894306",
+      "sourceSku": null,
+      "name": "Lattissima one by De’Longhi",
+      "priceMinor": 125000000,
+      "saleMinor": 105000000,
+      "soldOut": false,
+      "sourceCategoryId": 216654,
+      "categoryIds": [
+        216654
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "machines",
+      "sourceUrl": "https://espressomongolia.mn/products/216654/894306",
+      "imageSources": [
+        "https://cdn.zochil.shop/404fc3e0-55dd-4f23-9d28-0b79cb60e89f.jpg",
+        "https://cdn.zochil.shop/f0095ffb-22d3-4159-9278-645ad723ab49.jpg",
+        "https://cdn.zochil.shop/2ae6a48e-b10d-4cb2-9579-24d86c9de71d.jpg",
+        "https://cdn.zochil.shop/a23ab99b-49ed-45ad-bf51-d84588010a2d.jpg",
+        "https://cdn.zochil.shop/45fa4d97-a300-4d77-9467-533d8af863f0.jpg",
+        "https://cdn.zochil.shop/50fc7de7-fa67-416c-97ff-b1bc2aed5759.jpg"
+      ],
+      "description": "✔️19 бар-н даралттай\n✔️40мл, 110мл-р хар кофе болон латте, капучино кофе гарах тохиргоотой\n✔️Усны савны хэмжээ-1 литр\n✔️9 минутын дараа автоматаар унтарна\n✔️Хэрэглэсэн капсулны савны багтаамж: 8-10ш\n✔️Хэмжээ:15.4см*25.6cм*32.4см\n✔️Жин: 4.2кг\n✔️Итали улсад үйлдвэрлэсэн\n✔️Бээжин хотын NESPRESSO албан ёсны дэлгүүрээс ирсэн"
+    },
+    {
+      "id": 886330,
+      "code": "ESPRESSO-ZOCHIL-886330",
+      "sourceSku": null,
+      "name": "Samra Origins by The Weekend",
+      "priceMinor": 14500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": null,
+      "categoryIds": [],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/null/886330",
+      "imageSources": [
+        "https://cdn.zochil.shop/5309832f-d60f-497e-8345-161d6ada7266.jpg",
+        "https://cdn.zochil.shop/72a7a494-6a89-41f5-9c8d-a7730601e4f9.jpg",
+        "https://cdn.zochil.shop/1e5cdcd9-c23f-4112-af79-d9e1271fcf77.jpg"
+      ],
+      "description": "✔️90% дахин боловсруулсан Зэвэрдэггүй ган материалтай\n✔️Халуун хүйтэнээ 2-4цаг барина\n✔️Аяга таваг угаагчинд угааж болно\n✔️Багтаамж: 400мл, Хэмжээ: 17см*8см\n‼️Газтай шингэн зүйл хийж болохгүй. Хөлдөөгч болон богино долгионы зууханд хийж болохгүй"
+    },
+    {
+      "id": 873154,
+      "code": "ESPRESSO-ZOCHIL-873154",
+      "sourceSku": null,
+      "name": "Starbucks decaf",
+      "priceMinor": 15000000,
+      "saleMinor": 13500000,
+      "soldOut": false,
+      "sourceCategoryId": 216898,
+      "categoryIds": [
+        216898
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216898/873154",
+      "imageSources": [
+        "https://cdn.zochil.shop/151fb495-0bb0-4d5d-9e8f-52728b2b9884.jpg"
+      ],
+      "description": "☕️ Decaf кофе хэзээ уух вэ?\nОройн цагаар:\nЭнгийн кофе дунджаар 80-100мг каффейн агуулдаг бол Decaf кофе нь ердөө 2–3 мг каффейн агуулдаг.\n🌃💤Тиймээс оройн цагаар уусан ч нойронд саад болохгүй.\n😇Мөн та өглөө 1–2 аяга энгийн кофе уусан ч дахин кофе уумаар санагдвал Декаф кофег сонгоорой. Ингэснээр өдөрт авах ёстой каффейны хэмжээг хэтрүүлэхгүй байх боломжтой.\n💛Хэрвээ энгийн кофе уугаад сандрах, зүрх дэлсэх, ходоод эвгүйрхэх шинж илэрдэг бол decaf нь илүү зөөлөн, биед ээлтэй сонголт. Каффейнд мэдрэмтгий хүмүүс уух боломжтой.\n🤰Өдөр бүр кофе ууж хэвшсэн эмэгтэйчүүд маань жирэмсэн үед decaf кофе-г сонгоорой."
+    },
+    {
+      "id": 861670,
+      "code": "ESPRESSO-ZOCHIL-861670",
+      "sourceSku": null,
+      "name": "Vertuo up-Blue",
+      "priceMinor": 83000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216655,
+      "categoryIds": [
+        216655
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "machines",
+      "sourceUrl": "https://espressomongolia.mn/products/216655/861670",
+      "imageSources": [
+        "https://cdn.zochil.shop/f9cbfc1a-df8e-4bd7-a260-d9b60cc7e57d.jpg",
+        "https://cdn.zochil.shop/54280e95-dfc2-4fba-bcd7-456ab499e290.jpg",
+        "https://cdn.zochil.shop/8b66cadc-faaa-471d-bda2-ae524796eca4.jpg",
+        "https://cdn.zochil.shop/61ce3af3-019e-4a48-8563-6925aeb3e8e2.jpg"
+      ],
+      "description": "VERTUO UP\nNespresso брэндийн Цоо шинэ , Хамгийн сүүлд гарсан загвар ирлээ\nЭнэхүү кофе машин нь анх 2026.01 сард Америк улсад танилцуулагдан гарсан бөгөөд, дэлхийн бусад улс оронд дөнгөж борлуулагдаж  эхэлж байгаа шинэ загвар юм\n✔️3хан секундэд халж амтат кофег гаргахад бэлэн болно\n✔️Усны савыг хажуу талд нь тавих үеийн хэмжээ:\n22×39×25.5см\n✔️Ар талд тавих үеийн хэмжээ:\n12×49×25.5см\n✔️Жин: ойролцоогоор 4кг\n✔️Том багтаамжтай усны сав 1.4л\n✔️Ice & Latte mode буюу #Aramode тусгай тохиргоотой"
+    },
+    {
+      "id": 856955,
+      "code": "ESPRESSO-ZOCHIL-856955",
+      "sourceSku": null,
+      "name": "Travel mug-Vanilla white",
+      "priceMinor": 12000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/856955",
+      "imageSources": [
+        "https://cdn.zochil.shop/a98ced20-ca90-49e3-8f15-506b3b367af8.jpg",
+        "https://cdn.zochil.shop/35c6668c-2187-49c5-bd9e-89e2e3a693a7.jpg",
+        "https://cdn.zochil.shop/16b8273e-a0fd-4e44-9491-c40095954f51.jpg"
+      ],
+      "description": "✔️90% дахин боловсруулсан Зэвэрдэггүй ган материалтай\n✔️Халуун хүйтэнээ 2-4цаг барина\n✔️Аяга таваг угаагчинд угааж болно\n✔️Багтаамж: 400мл, Хэмжээ: 17см*8см\n‼️Газтай шингэн зүйл хийж болохгүй. Хөлдөөгч болон богино долгионы зууханд хийж болохгүй"
+    },
+    {
+      "id": 856952,
+      "code": "ESPRESSO-ZOCHIL-856952",
+      "sourceSku": null,
+      "name": "Travel mug-Lavender",
+      "priceMinor": 12000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/856952",
+      "imageSources": [
+        "https://cdn.zochil.shop/b9cde2d2-09e6-4806-984e-52827141b3e0.jpg",
+        "https://cdn.zochil.shop/dfdf9303-79de-4497-acf7-f4f8300463de.jpg",
+        "https://cdn.zochil.shop/0cbc28f7-bfdd-4391-8910-48284b25ec10.jpg"
+      ],
+      "description": "✔️90% дахин боловсруулсан Зэвэрдэггүй ган материалтай\n✔️Халуун хүйтэнээ 2-4цаг барина\n✔️Аяга таваг угаагчинд угааж болно\n✔️Багтаамж: 400мл, Хэмжээ: 17см*8см\n‼️Газтай шингэн зүйл хийж болохгүй. Хөлдөөгч болон богино долгионы зууханд хийж болохгүй"
+    },
+    {
+      "id": 856941,
+      "code": "ESPRESSO-ZOCHIL-856941",
+      "sourceSku": null,
+      "name": "Travel mug -City sun Yellow",
+      "priceMinor": 10500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/856941",
+      "imageSources": [
+        "https://cdn.zochil.shop/4ed7edf4-1dad-4e4d-b7f6-14844018b4d2.jpg",
+        "https://cdn.zochil.shop/9019c679-63e2-40e6-ae15-92a40fc91936.jpg",
+        "https://cdn.zochil.shop/cfd6fd7f-f1ff-4310-9a3c-021d71e96275.jpg"
+      ],
+      "description": "✔️90% дахин боловсруулсан Зэвэрдэггүй ган материалтай\n✔️Халуун хүйтэнээ 2-4цаг барина\n✔️Аяга таваг угаагчинд угааж болно\n✔️Багтаамж: 300мл, Хэмжээ: 15см*7.6см\n‼️Газтай шингэн зүйл хийж болохгүй. Хөлдөөгч болон богино долгионы зууханд хийж болохгүй"
+    },
+    {
+      "id": 855428,
+      "code": "ESPRESSO-ZOCHIL-855428",
+      "sourceSku": null,
+      "name": "Premium Matcha Latte",
+      "priceMinor": 7500000,
+      "saleMinor": 6000000,
+      "soldOut": false,
+      "sourceCategoryId": 216869,
+      "categoryIds": [],
+      "unresolvedCategoryIds": [
+        216869
+      ],
+      "group": "tea",
+      "sourceUrl": "https://espressomongolia.mn/products/216869/855428",
+      "imageSources": [
+        "https://cdn.zochil.shop/920300ad-7c86-4805-9923-c9b92dea1c97.jpg",
+        "https://cdn.zochil.shop/0fdad658-f2fb-46d1-9168-057627288e5a.jpg",
+        "https://cdn.zochil.shop/c29ee9c4-24b1-41c7-ac56-69740268758e.jpg"
+      ],
+      "description": "Matcha Latte\n✔️15gr*35ш\n🍵Халуун сүүтэй, эсвэл мөстэй сүүтэй хольж уувал илүү амттай"
+    },
+    {
+      "id": 816552,
+      "code": "ESPRESSO-ZOCHIL-816552",
+      "sourceSku": null,
+      "name": "Nespresso Barista recipe glasses",
+      "priceMinor": 9000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": null,
+      "categoryIds": [],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/null/816552",
+      "imageSources": [
+        "https://cdn.zochil.shop/2d3359ae-087f-46e7-bfd4-dc8f6005692c.jpg",
+        "https://cdn.zochil.shop/e5d69d81-984f-4daf-b8ca-a6e372889d48.jpg",
+        "https://cdn.zochil.shop/4eab121a-065a-4ecd-8aeb-be17be63a2b1.jpg"
+      ],
+      "description": "Barista Recipe Glasses - Small\nБагтаамж: 350мл\nТоо ширхэг: 2ш"
+    },
+    {
+      "id": 816551,
+      "code": "ESPRESSO-ZOCHIL-816551",
+      "sourceSku": null,
+      "name": "Nespresso Touch mug",
+      "priceMinor": 8500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/816551",
+      "imageSources": [
+        "https://cdn.zochil.shop/9b0d4ee0-a579-4ed9-b2c5-a79c1a856317.jpg",
+        "https://cdn.zochil.shop/8822e07b-c548-424d-b604-d6d285cc06d7.jpg",
+        "https://cdn.zochil.shop/380dc17e-fa9a-4682-865d-6e381d589ad7.jpg"
+      ],
+      "description": "Nespresso Touch mug\nХэмжээ: 16.4*14.4 cm\nБагтаамж: 345 мл\nХалуунаа барих хугацаа: 1.5-2цаг\nМатериал: Stainless steel"
+    },
+    {
+      "id": 814192,
+      "code": "ESPRESSO-ZOCHIL-814192",
+      "sourceSku": null,
+      "name": "Monin артист соус",
+      "priceMinor": 3500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/814192",
+      "imageSources": [
+        "https://cdn.zochil.shop/c20b544b-de36-470d-b3bf-9361c9b413e0.jpg",
+        "https://cdn.zochil.shop/cb000603-e92c-4a51-999e-3011f0680394.jpg",
+        "https://cdn.zochil.shop/16e9b7f0-743a-4153-8b54-f8495c86eafc.jpg",
+        "https://cdn.zochil.shop/c3cb05e9-fdd3-4f0f-ae5d-320842d95483.jpg",
+        "https://cdn.zochil.shop/1949248e-b758-4c83-a508-7499d4888dee.jpg",
+        "https://cdn.zochil.shop/b526bf19-fea5-4fbd-8c8b-421f48f2c76f.jpg",
+        "https://cdn.zochil.shop/9b30f999-31ba-40d9-9300-fdc3ac7606ae.jpg"
+      ],
+      "description": "Monin брэндийн Латте арт хийх зориулалттай 150мл артист sauce\n✔️Matcha sauce\n✔️Caramel sauce\nЛатте артыг Гэртээ хийх боломжтой боллоо\n🏷️35’000₮\nХятадын Monin албан ёсны дэлгүүрээс ирсэн"
+    },
+    {
+      "id": 800511,
+      "code": "ESPRESSO-ZOCHIL-800511",
+      "sourceSku": null,
+      "name": "Inissia-creamy white",
+      "priceMinor": 58000000,
+      "saleMinor": 53000000,
+      "soldOut": false,
+      "sourceCategoryId": null,
+      "categoryIds": [],
+      "unresolvedCategoryIds": [],
+      "group": "machines",
+      "sourceUrl": "https://espressomongolia.mn/products/null/800511",
+      "imageSources": [
+        "https://cdn.zochil.shop/9312aa20-40c0-4bee-9c77-f901d4a4eb56.jpg"
+      ],
+      "description": "✔️19 бар-н даралттай\n✔️40мл, 110мл-р кофе гарах тохиргоотой\n✔️Усны савны хэмжээ-700мл\n✔️9 минутын дараа автоматаар унтарна\n✔️Хэрэглэсэн капсулны савны багтаамж: 9-11ш\n✔️Хэмжээ:12см*23см*32см"
+    },
+    {
+      "id": 796056,
+      "code": "ESPRESSO-ZOCHIL-796056",
+      "sourceSku": null,
+      "name": "Ом лаа",
+      "priceMinor": 7000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/796056",
+      "imageSources": [
+        "https://cdn.zochil.shop/ff9a8275-0728-47ec-8ec7-4e8c7c410aca.jpg",
+        "https://cdn.zochil.shop/2f191a58-b777-44b6-9f30-8e92fd6309a5.jpg",
+        "https://cdn.zochil.shop/d8b89f27-e986-4eab-ba6a-4a3545fb4686.jpg",
+        "https://cdn.zochil.shop/bbf0ef02-7072-43ed-9739-0d2b1642d211.jpg"
+      ],
+      "description": "🕉 ОМ тарни гэж юу вэ?\nОМ (ॐ) бол эртний Энэтхэг, Буддын болон Иогийн гүн ухаанд\nорчлон ертөнцийн анхны авиа, бүх юмсын эхлэл гэж үздэг ариун тарни юм.\nОМ тарнийг удаан, гүнзгий уншсанаар，дотоод ертөнцтэйгээ холбогдож, амар амгаланг мэдэрч болно.\nТа Иога, бясалгалын үер энэхүү лаагаа асаах нь тухайн орон зайг ариусгаж,оюун санаагаа төвлөрөхөд нь туслана.\n🔥 Лааны дөл нь:\n– Анхаарлыг нэг цэгт төвлөрүүлж\n– Гадаад элдэв бодлыг намжааж\n– Дотоод чимээгүйд таныг аажмаар хөтөлнө.\nОМ тарнийн ариун утга,лааны дулаахан гэрэл хоёр нэгдсэнээр бие • сэтгэл • оюун байгалийн хэмнэлд орж, бясалгал илүү гүн, тайван, үр дүнтэй болдог."
+    },
+    {
+      "id": 784215,
+      "code": "ESPRESSO-ZOCHIL-784215",
+      "sourceSku": null,
+      "name": "Nespresso аяга таваг сет",
+      "priceMinor": 5500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/784215",
+      "imageSources": [
+        "https://cdn.zochil.shop/6c36d088-68e5-4310-8fe6-4336e2b2d596.jpg",
+        "https://cdn.zochil.shop/b1bfce7b-86bc-4d2d-bda2-7ccb3a3e80cb.jpg",
+        "https://cdn.zochil.shop/1be3d8d8-fd5b-4e6a-95b2-a6e373b1f308.jpg"
+      ],
+      "description": "Nespresso брэндийн шилэн 180млтэй аяга, таваг"
+    },
+    {
+      "id": 781260,
+      "code": "ESPRESSO-ZOCHIL-781260",
+      "sourceSku": null,
+      "name": "Гэрийн энерги цэвэрлэх лаа сет",
+      "priceMinor": 26000000,
+      "saleMinor": 23000000,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/781260",
+      "imageSources": [
+        "https://cdn.zochil.shop/53134af6-3645-4edf-855a-f6a7b05ba315.jpg"
+      ],
+      "description": "-Хар лаа 1 хайрцаг (3штэй)\n-7 энергийн лаа 1хайрцаг (3штэй)\n-7 энергийн лаа шилтэй\n☎️94252350"
+    },
+    {
+      "id": 738938,
+      "code": "ESPRESSO-ZOCHIL-738938",
+      "sourceSku": null,
+      "name": "Nespresso Citiz- black",
+      "priceMinor": 95000000,
+      "saleMinor": 85000000,
+      "soldOut": false,
+      "sourceCategoryId": 216654,
+      "categoryIds": [
+        216654
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "machines",
+      "sourceUrl": "https://espressomongolia.mn/products/216654/738938",
+      "imageSources": [
+        "https://cdn.zochil.shop/8a037cfc-9561-4163-a49f-ddd5c1b85ac3.jpg",
+        "https://cdn.zochil.shop/76b8bf59-dac7-4027-94b3-3a0b5471fcef.jpg",
+        "https://cdn.zochil.shop/3ecfe2bd-30c8-4db4-8000-f4d5d86e4529.jpg"
+      ],
+      "description": "⭐️Nespresso ⭐️ Citiz\n☕️Espresso 40мл\n☕️Lungo 110мл гэсэн 2 төрлөөр хар кофе гарна\n✔️Хэмжээ : 13*27.8*37.2см,  Жин: 3.4кг , Цэвэр усны савны багтаамж: 1л, 19 бар-н даралттай, 25сек-д халж кофе гарахад бэлэн болно.\n☎️94252350\nХүргэлттэй🚚"
+    },
+    {
+      "id": 734318,
+      "code": "ESPRESSO-ZOCHIL-734318",
+      "sourceSku": null,
+      "name": "Nespresso travel mug",
+      "priceMinor": 10500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/734318",
+      "imageSources": [
+        "https://cdn.zochil.shop/053d007a-a659-4dc8-9e20-d6e20356068f.jpg",
+        "https://cdn.zochil.shop/b16b400e-3c7c-4b7c-ab35-8ebb47ee086c.jpg",
+        "https://cdn.zochil.shop/2684e965-ad06-4d2e-8095-3d4ecda16c7f.jpg"
+      ],
+      "description": "✔️90% дахин боловсруулсан Зэвэрдэггүй ган материалтай\n✔️Халуун хүйтэнээ 2-4цаг барина\n✔️Аяга таваг угаагчинд угааж болно\n✔️Багтаамж: 300мл, Хэмжээ: 15см*7.6см\n‼️Газтай шингэн зүйл хийж болохгүй. Хөлдөөгч болон богино долгионы зууханд хийж болохгүй"
+    },
+    {
+      "id": 727844,
+      "code": "ESPRESSO-ZOCHIL-727844",
+      "sourceSku": null,
+      "name": "Өлзий лаа",
+      "priceMinor": 7000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/727844",
+      "imageSources": [
+        "https://cdn.zochil.shop/ecdec846-1d6a-4c65-b950-86fc3299dc33.jpg",
+        "https://cdn.zochil.shop/b5ab991e-344c-4e46-b577-dc5cbc3da861.jpg"
+      ],
+      "description": "🆕✨Шинэ лаа ирлээ\nӨлзий хээ нь эзэндээ баяр жаргал, эд баялгийг дуудан, урт удаан наслахыг бэлэгддэг учир эрт дээр үеэс Монголчууд гэрийн эд хэрэгсэл, гоёл зүүлт, хувцас эдлэлдээ өргөн хэрэглэсээр ирсэн уламжлалтай. Баяр баясал, аз жаргалын төгсөшгүй байдлыг бэлэгддэг учиртай.\n🏷️70’000₮\n☎️94252350"
+    },
+    {
+      "id": 718752,
+      "code": "ESPRESSO-ZOCHIL-718752",
+      "sourceSku": null,
+      "name": "Nespresso dark chocolate",
+      "priceMinor": 5500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": null,
+      "categoryIds": [],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/null/718752",
+      "imageSources": [
+        "https://cdn.zochil.shop/e67f5cc2-e951-44f6-a90c-a81a13c68891.jpg",
+        "https://cdn.zochil.shop/d5089bb6-a518-4fa4-b474-163bc1ede333.jpg",
+        "https://cdn.zochil.shop/c3f0b286-1ae7-4141-a780-a478040fa97d.jpg"
+      ],
+      "description": "Nespresso dark chocolate 70%\n🏷️40ш-тэй 55’000₮"
+    },
+    {
+      "id": 701327,
+      "code": "ESPRESSO-ZOCHIL-701327",
+      "sourceSku": null,
+      "name": "Ажил үйлсийн лаа сет",
+      "priceMinor": 23000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/701327",
+      "imageSources": [
+        "https://cdn.zochil.shop/cf1df535-8ff6-4aef-931c-879cf54ffb10.jpg",
+        "https://cdn.zochil.shop/91816074-e8a5-4f18-bcfc-4ee1dd6de5f6.jpg",
+        "https://cdn.zochil.shop/5cadfe01-5c48-4740-ad35-aaa379354d7c.jpg"
+      ],
+      "description": "Ажил үйлс, мөнгөний лаануудын маань сет гарлаа🎉\n🫶БАГЦААРАА ИЛҮҮ ХЯМД🫶\n🔵Хоолойн хүрд буюу бусадтай харилцах, өөрийгөө илэрхийлэх хүрдийг сайжируулах нь чухал бөгөөд ингэснээр таны ажил үйлс бүтэмжтэй, гэрээ хэлэлцээр амжилттай байх болно. Тус хүрдний цэнхэр лаа том-1ш, жижиг-1ш , нарийн 1 хайрцаг (3штэй)\n🟡Наран сүлжээ буюу 3-р хүрд тэнцвэртэй байвал тухайн хүн өөдрөг, элбэг хангалуун,мөнгөөр дутдаггүй тул энэ хүрдийг тэнцвэржүүлэх жижиг лаа 1ш, нарийн лаа 1 хайрцаг (3штэй) тус сет-д багтсан байгаа.\n🏷️230’000➡️180’000₮\nХүргэлт ҮНЭГҮЙ\n☎️94252350"
+    },
+    {
+      "id": 698251,
+      "code": "ESPRESSO-ZOCHIL-698251",
+      "sourceSku": null,
+      "name": "Essenzia Mini black",
+      "priceMinor": 55000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216654,
+      "categoryIds": [
+        216653,
+        216654
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "machines",
+      "sourceUrl": "https://espressomongolia.mn/products/216654/698251",
+      "imageSources": [
+        "https://cdn.zochil.shop/52ec753f-5d02-4d75-b68e-bbf953716c33.jpg",
+        "https://cdn.zochil.shop/85b79d4e-16ee-43e5-807c-ada2f0022d0a.jpg",
+        "https://cdn.zochil.shop/7ddfe3da-2825-4189-9b1a-e1957ce40b6a.jpg",
+        "https://cdn.zochil.shop/7419e109-180e-4034-95c0-12c64c6c34c2.jpg"
+      ],
+      "description": "✨NESPRESSO -Essenzia Mini Black#\n✔️19 бар-н даралттай\n✔️40мл, 110мл-р кофе гарах тохиргоотой\n✔️Усны савны хэмжээ-600мл\n✔️9 минутын дараа автоматаар унтарна\n✔️Хэрэглэсэн капсулны савны багтаамж: 5-6ш\n✔️Хэмжээ:11см*20.5cм*32.5см\n✔️Солонгосоос ирсэн\n☎️94252350"
+    },
+    {
+      "id": 675065,
+      "code": "ESPRESSO-ZOCHIL-675065",
+      "sourceSku": null,
+      "name": "Espresso set",
+      "priceMinor": 9900000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/675065",
+      "imageSources": [
+        "https://cdn.zochil.shop/2c05e006-a85c-4d6a-87f1-59d41c253bfd.jpg",
+        "https://cdn.zochil.shop/9dd94586-ffa3-4389-81fa-4b164ebe0f8a.jpg",
+        "https://cdn.zochil.shop/006e8f9b-36e6-4fa7-a838-5f2aa401b43e.jpg",
+        "https://cdn.zochil.shop/79648de0-b676-4e99-93ef-73c69d819402.jpg"
+      ],
+      "description": "Espresso set\n🤌2ш 80мл аяга таваг\n🤌2 ш халбагатай сет\n🏷️99’000₮"
+    },
+    {
+      "id": 656307,
+      "code": "ESPRESSO-ZOCHIL-656307",
+      "sourceSku": null,
+      "name": "Сүпер сет",
+      "priceMinor": 16000000,
+      "saleMinor": 12000000,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/656307",
+      "imageSources": [
+        "https://cdn.zochil.shop/4ca766f2-3504-4fb3-939c-928a9fcc7e9a.jpg",
+        "https://cdn.zochil.shop/608e345b-e8c0-45be-b3c8-7d5f5a7cc414.jpg"
+      ],
+      "description": "Хамгийн их эрэлттэй байдаг лаануудын маань сет гарлаа🎉\nҮүнд:👇\n-Хар цагаан хэл ам цэвэрлэх хар лаа -3ш\n-Энергийн 7 өнгө орсон нарийн лаа-3ш\n-Мөнгөний шилтэй жижиг лаа-1ш\n-Ажил үйлсийн жижиг лаа-1ш\n🏷️160’000➡️120’000₮\n☀️Хэл ам, хэрүүлийн муу энерги байгаа гэж үзвэл эхлээд хар лаагаар цэвэрлээд дараа нь энерги тэнцвэржүүлэх лаагаа асаагаарай. Мөн та мөнгөний болон ажил үйлсийн лаагаа хүссэн үедээ асааж ажил үйлсээ бүтэмжтэй болгон орлогын үүдээ нээгээрэй 💸💰\nХүргэлт ҮНЭГҮЙ\n☎️94252350"
+    },
+    {
+      "id": 634600,
+      "code": "ESPRESSO-ZOCHIL-634600",
+      "sourceSku": null,
+      "name": "Капсулны жижиг сав",
+      "priceMinor": 4500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/634600",
+      "imageSources": [
+        "https://cdn.zochil.shop/ab3a222b-c472-4c9c-bf58-16cddb42a5bb.jpg",
+        "https://cdn.zochil.shop/45c5ce17-68e4-48ce-bf81-ea22042f64ce.jpg"
+      ],
+      "description": "⭐️Nespresso⭐️\nMedium size capsule keeper\n☎️94252350"
+    },
+    {
+      "id": 625915,
+      "code": "ESPRESSO-ZOCHIL-625915",
+      "sourceSku": null,
+      "name": "Лааны суурь",
+      "priceMinor": 3500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": null,
+      "categoryIds": [],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/null/625915",
+      "imageSources": [
+        "https://cdn.zochil.shop/1ae65696-6721-48a0-917b-3e06d7113ffd.jpg",
+        "https://cdn.zochil.shop/8377b6a2-937e-4e1f-a7a0-3dcf1de83521.jpg"
+      ],
+      "description": "нарийн лааны шилэн суурь"
+    },
+    {
+      "id": 624708,
+      "code": "ESPRESSO-ZOCHIL-624708",
+      "sourceSku": null,
+      "name": "Nespresso Nomad  Travel Mug",
+      "priceMinor": 14000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": null,
+      "categoryIds": [],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/null/624708",
+      "imageSources": [
+        "https://cdn.zochil.shop/a42a1cb4-2bf9-4e5d-8f63-7a30a25c1e10.jpg",
+        "https://cdn.zochil.shop/47eca999-b242-4ece-abba-787b712593ca.jpg",
+        "https://cdn.zochil.shop/d42f591e-bbdb-42b8-8797-ffa1b529910c.jpg"
+      ],
+      "description": "☕️Nespresso ☕️ NOMAD TRAVEL MUG\nХэмжээ: 540мл\n🔥Халуунаа 3 цаг\n❄️Хүйтэнээ 5 цаг хадгална\n🏷️95’000₮\n☎️94252350"
+    },
+    {
+      "id": 623016,
+      "code": "ESPRESSO-ZOCHIL-623016",
+      "sourceSku": null,
+      "name": "Ажил үйлс, мөнгөний лааны сет",
+      "priceMinor": 21600000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/623016",
+      "imageSources": [
+        "https://cdn.zochil.shop/9020fc6f-6b2d-432d-b0e2-466e0aa1fe72.jpg"
+      ],
+      "description": "🧧💰Ажил үйлс, мөнгөний лааны сет\n✔️100цаг асах шилтэй том лаа-2ш\n✔️14-16цаг асах шилтэй жижиг лаа-2ш\n✔️Шилгүй жижиг лаа-2ш\n🏷️216’000₮➡️180’000₮\n☎️94252350"
+    },
+    {
+      "id": 621728,
+      "code": "ESPRESSO-ZOCHIL-621728",
+      "sourceSku": null,
+      "name": "Nespresso INISIA",
+      "priceMinor": 58000000,
+      "saleMinor": 53000000,
+      "soldOut": false,
+      "sourceCategoryId": 216654,
+      "categoryIds": [
+        216654
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "machines",
+      "sourceUrl": "https://espressomongolia.mn/products/216654/621728",
+      "imageSources": [
+        "https://cdn.zochil.shop/a50d6ade-8151-4edd-a949-50d3d3dda757.jpg",
+        "https://cdn.zochil.shop/68ffdb0b-30c6-41ec-a24e-06db89f2c2c4.jpg",
+        "https://cdn.zochil.shop/ba82914c-eba8-411e-947f-00ca8908053c.jpg"
+      ],
+      "description": "✔️19 бар-н даралттай\n✔️40мл, 110мл-р кофе гарах тохиргоотой\n✔️Усны савны хэмжээ-700мл\n✔️9 минутын дараа автоматаар унтарна\n✔️Хэрэглэсэн капсулны савны багтаамж: 9-11ш\n✔️Хэмжээ:12см*23см*32см"
+    },
+    {
+      "id": 606869,
+      "code": "ESPRESSO-ZOCHIL-606869",
+      "sourceSku": null,
+      "name": "NESPRESSO MIA capsule dispenser",
+      "priceMinor": 14000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/606869",
+      "imageSources": [
+        "https://cdn.zochil.shop/cf358774-c9d9-446a-b12a-61d809729f45.jpg",
+        "https://cdn.zochil.shop/e30b0c6e-3cb5-40c7-a714-cb5987254b8d.jpg",
+        "https://cdn.zochil.shop/372c16fe-5cbe-4eb7-824d-263d0d51d1de.jpg"
+      ],
+      "description": "NESPRESSO MIA capsule dispenser\n✔️Жижиг капсул-60ш, том капсул 30ш багтана\n✔️хэмжээ: 15.2*15.2*18.3см\nХүргэлт үнэгүй\n☎️94252350"
+    },
+    {
+      "id": 605304,
+      "code": "ESPRESSO-ZOCHIL-605304",
+      "sourceSku": null,
+      "name": "CAFFE CALEO original capsule",
+      "priceMinor": 15500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216867,
+      "categoryIds": [
+        216867,
+        216897
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216867/605304",
+      "imageSources": [
+        "https://cdn.zochil.shop/a430bddb-e72f-4271-ac07-f64b76f3c269.jpg",
+        "https://cdn.zochil.shop/6c82381a-1594-4ae8-91db-21cc83f2d0e7.jpg",
+        "https://cdn.zochil.shop/7bd2ec77-218f-4b02-a1ed-3f498aa059c8.jpg"
+      ],
+      "description": "🎉Италийн CAFFE CALEO 100ш-тэй жижиг капсул кофе ирлээ🎉 Дотроо доорх 5 төрөлтэй:\n🟢Allegro:20ш (хүч -6)\n🟣Mattinata:20ш (хүч-7)\n🟡Melodioso-20ш(хүч-8)\n🟠Armonioso-20ш(хүч-8)\n🔴Pieno-20ш(хүч-11)\n100ш-155’000₮\n☎️94252350"
+    },
+    {
+      "id": 605091,
+      "code": "ESPRESSO-ZOCHIL-605091",
+      "sourceSku": null,
+      "name": "Энергийн заслын лаа сет (шилгүй)",
+      "priceMinor": 12600000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": null,
+      "categoryIds": [],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/null/605091",
+      "imageSources": [
+        "https://cdn.zochil.shop/c0eb04f4-f3f0-4a52-887e-3367ddf9491f.jpg",
+        "https://cdn.zochil.shop/1ccd6755-6818-4cd3-81b0-856787c58fc8.jpg",
+        "https://cdn.zochil.shop/6e16915e-ed01-4369-a61a-4692e1e81349.jpg"
+      ],
+      "description": "Энергийн заслын лаа (шилгүй)"
+    },
+    {
+      "id": 605085,
+      "code": "ESPRESSO-ZOCHIL-605085",
+      "sourceSku": null,
+      "name": "Энергийн заслын лаа сет (шилтэй)",
+      "priceMinor": 14000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/605085",
+      "imageSources": [
+        "https://cdn.zochil.shop/c951134d-5886-4644-80af-afb07b709826.jpg",
+        "https://cdn.zochil.shop/96a18933-ab9e-49cd-a0f8-0974a4a568d7.jpg",
+        "https://cdn.zochil.shop/8758d9e2-0589-46ed-a53d-a814f8563415.jpg"
+      ],
+      "description": "Энергийн заслын лаа 7ш"
+    },
+    {
+      "id": 598885,
+      "code": "ESPRESSO-ZOCHIL-598885",
+      "sourceSku": null,
+      "name": "Vertuo 150мл сет",
+      "priceMinor": 13500000,
+      "saleMinor": null,
+      "soldOut": true,
+      "sourceCategoryId": 216900,
+      "categoryIds": [
+        216900
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216900/598885",
+      "imageSources": [
+        "https://cdn.zochil.shop/ddbbab95-41e6-4ebe-afb3-06df8d5d55a1.jpg"
+      ],
+      "description": "✔️4 төрөлтэй\n✔️150мл кофе гарна\n✔️Vertuo буюу том капсул"
+    },
+    {
+      "id": 589905,
+      "code": "ESPRESSO-ZOCHIL-589905",
+      "sourceSku": null,
+      "name": "Nespesso Pixie espresso cup",
+      "priceMinor": 4500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/589905",
+      "imageSources": [
+        "https://cdn.zochil.shop/6013f26a-3d06-4d6e-b248-8b9bdb8b3ab8.jpg",
+        "https://cdn.zochil.shop/80d8f8e4-5fcd-4e2e-a69c-207eec7b428b.jpg",
+        "https://cdn.zochil.shop/b3ffe23d-d846-49ec-85ce-ebc377b80a46.jpg"
+      ],
+      "description": "Nespresso Pixie espresso cup\n60мл-45’000₮"
+    },
+    {
+      "id": 571440,
+      "code": "ESPRESSO-ZOCHIL-571440",
+      "sourceSku": null,
+      "name": "Boho Dreams manifesting candle",
+      "priceMinor": 5500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571440",
+      "imageSources": [
+        "https://cdn.zochil.shop/00a51901-d199-4f75-90dc-9ccf9dadf33b.png",
+        "https://cdn.zochil.shop/088ac108-67c1-4511-85e6-b9fc4e567ad6.png"
+      ],
+      "description": "Орц:Буурцагны тос\nАсах цаг:80цаг\nХэмжээ: 20.5см"
+    },
+    {
+      "id": 571437,
+      "code": "ESPRESSO-ZOCHIL-571437",
+      "sourceSku": null,
+      "name": "Purifying Moon manifesting candle",
+      "priceMinor": 5500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571437",
+      "imageSources": [
+        "https://cdn.zochil.shop/907dbde5-119b-41f4-bf82-8d193412da78.png",
+        "https://cdn.zochil.shop/c8112838-2c78-45d0-b93b-da9623d2d6ec.png"
+      ],
+      "description": "Орц:Буурцагны тос\nАсах цаг:80цаг\nХэмжээ: 20.5см"
+    },
+    {
+      "id": 571429,
+      "code": "ESPRESSO-ZOCHIL-571429",
+      "sourceSku": null,
+      "name": "Love Spell manifesting candle",
+      "priceMinor": 5500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571429",
+      "imageSources": [
+        "https://cdn.zochil.shop/8f55f055-d754-4413-b3b5-060ccebdee4d.png",
+        "https://cdn.zochil.shop/031a4d3c-322c-4785-9ff8-985f22113c98.png"
+      ],
+      "description": "Орц:Буурцагны тос\nАсах цаг:80цаг\nХэмжээ: 20.5см"
+    },
+    {
+      "id": 571427,
+      "code": "ESPRESSO-ZOCHIL-571427",
+      "sourceSku": null,
+      "name": "Бүтэн сарны лаа",
+      "priceMinor": 3500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571427",
+      "imageSources": [
+        "https://cdn.zochil.shop/3d465b4d-a117-4624-a482-73d319e75008.png",
+        "https://cdn.zochil.shop/17cd2848-d62e-4129-bd65-8213b0c14a43.png",
+        "https://cdn.zochil.shop/0d5c9623-aebc-4973-9022-c6345d9f76be.png"
+      ],
+      "description": "Бүтэн сартай шөнө саранд хүслээ шивнэхэд хэрэглэнэ"
+    },
+    {
+      "id": 571419,
+      "code": "ESPRESSO-ZOCHIL-571419",
+      "sourceSku": null,
+      "name": "Энергийн 7-р хүрдний лаа",
+      "priceMinor": 7000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571419",
+      "imageSources": [
+        "https://cdn.zochil.shop/996f689e-58b9-4391-a0fc-3b1964380f0f.png",
+        "https://cdn.zochil.shop/150e25ac-8378-44d0-9dd4-82bdd18fe361.png"
+      ],
+      "description": "Энергийн 7-р хүрдний лаа\nОрц:Дал модны лав\nАсах цаг:100 цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571413,
+      "code": "ESPRESSO-ZOCHIL-571413",
+      "sourceSku": null,
+      "name": "Энергийн 6-р хүрдний лаа",
+      "priceMinor": 7000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571413",
+      "imageSources": [
+        "https://cdn.zochil.shop/f34f123c-7301-4cf0-a34a-3fbb61470744.png",
+        "https://cdn.zochil.shop/2d40ed25-2da1-406f-8f03-67fe94fc0dc5.png"
+      ],
+      "description": "Энергийн 6-р хүрдний лаа\nОрц:Дал модны лав\nАсах цаг:100 цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571411,
+      "code": "ESPRESSO-ZOCHIL-571411",
+      "sourceSku": null,
+      "name": "Энергийн 5-р хүрдний лаа",
+      "priceMinor": 7000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571411",
+      "imageSources": [
+        "https://cdn.zochil.shop/2fe69a25-3845-4a72-94bb-77e7f2b181ef.png",
+        "https://cdn.zochil.shop/a7526f7e-c54e-48b8-b7f7-ed936a21a33a.png"
+      ],
+      "description": "Энергийн 5-р хүрдний лаа\nОрц:Дал модны лав\nАсах цаг:100 цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571407,
+      "code": "ESPRESSO-ZOCHIL-571407",
+      "sourceSku": null,
+      "name": "Энергийн 4-р хүрдний лаа",
+      "priceMinor": 7000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571407",
+      "imageSources": [
+        "https://cdn.zochil.shop/cae1a1e0-4df8-40fc-a857-0ab679701ac5.png",
+        "https://cdn.zochil.shop/3c09df75-f6eb-401f-9b41-1487ab83fe08.png"
+      ],
+      "description": "Энергийн 4-р хүрдний лаа\nОрц:Дал модны лав\nАсах цаг:100 цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571406,
+      "code": "ESPRESSO-ZOCHIL-571406",
+      "sourceSku": null,
+      "name": "Энергийн 3-р хүрдний лаа",
+      "priceMinor": 7000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571406",
+      "imageSources": [
+        "https://cdn.zochil.shop/8450d9b3-af53-42d5-8bf1-264b9253c3f2.png",
+        "https://cdn.zochil.shop/140fd8f7-0805-4013-bfc8-ee73b51a9963.png"
+      ],
+      "description": "Энергийн 3-р хүрдний лаа\nОрц:Дал модны лав\nАсах цаг:100 цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571405,
+      "code": "ESPRESSO-ZOCHIL-571405",
+      "sourceSku": null,
+      "name": "Энергийн 2-р хүрдний лаа",
+      "priceMinor": 7000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571405",
+      "imageSources": [
+        "https://cdn.zochil.shop/0b60cc3a-1b00-483e-afe4-62dd4cc5ec8f.png",
+        "https://cdn.zochil.shop/b46be427-2445-4d72-857c-0f910618e743.png",
+        "https://cdn.zochil.shop/37480725-ba4b-4416-8262-a2f374c538d5.jpg"
+      ],
+      "description": "Энергийн 2-р хүрдний лаа\nОрц:Дал модны лав\nАсах цаг:100 цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571404,
+      "code": "ESPRESSO-ZOCHIL-571404",
+      "sourceSku": null,
+      "name": "Энергийн 1-р хүрдний лаа",
+      "priceMinor": 7000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571404",
+      "imageSources": [
+        "https://cdn.zochil.shop/0b4d8fcd-e5bd-461e-abdc-daaee764e8b7.png",
+        "https://cdn.zochil.shop/078e38ce-f507-4391-826a-a0d3ad70ffa6.png"
+      ],
+      "description": "Орц:Дал модны лав\nАсах цаг:100 цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571403,
+      "code": "ESPRESSO-ZOCHIL-571403",
+      "sourceSku": null,
+      "name": "Chakra candle 7",
+      "priceMinor": 7000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571403",
+      "imageSources": [
+        "https://cdn.zochil.shop/24f27f4b-1d0a-449f-8649-ffb46fcff10a.png",
+        "https://cdn.zochil.shop/5309c31f-66a5-474a-85a8-a9e997c6566b.png"
+      ],
+      "description": "Орц:Дал модны лав\nАсах цаг:100 цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571402,
+      "code": "ESPRESSO-ZOCHIL-571402",
+      "sourceSku": null,
+      "name": "Flower of Life цагаан лаа",
+      "priceMinor": 7000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571402",
+      "imageSources": [
+        "https://cdn.zochil.shop/e56bb325-521a-47dc-b830-b72d4bedba98.png",
+        "https://cdn.zochil.shop/fd9fd813-9a17-4d18-85a6-73e526dd0c5b.jpg",
+        "https://cdn.zochil.shop/83f27481-0e13-4033-a92c-7ab13b87ad98.jpg",
+        "https://cdn.zochil.shop/65237fed-c199-46b8-bd6d-e917ec0f8652.png"
+      ],
+      "description": "Flower of Life цагаан лаа\nОрц:Дал модны лав\nАсах цаг:100 цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571400,
+      "code": "ESPRESSO-ZOCHIL-571400",
+      "sourceSku": null,
+      "name": "Энергийн 7-р хүрдтэй лаа",
+      "priceMinor": 6000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571400",
+      "imageSources": [
+        "https://cdn.zochil.shop/fa930206-29e0-4297-aad7-1848bd87076e.jpg",
+        "https://cdn.zochil.shop/d165838a-8b7a-4839-b140-db23d4d41068.png"
+      ],
+      "description": "Энергийн 7-р хүрдтэй лаа\n1 хайрцагтаа 3ш\nОрц:Дал модны лав\nАсах цаг:8-9цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571398,
+      "code": "ESPRESSO-ZOCHIL-571398",
+      "sourceSku": null,
+      "name": "Black forest хар лаа",
+      "priceMinor": 6000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571398",
+      "imageSources": [
+        "https://cdn.zochil.shop/05c58c21-8638-4074-8624-2edc247a8a17.png",
+        "https://cdn.zochil.shop/3fd2cb4c-f7a2-4945-abdb-bb574b44134e.jpg",
+        "https://cdn.zochil.shop/01b889e7-7763-4685-8537-cbcb13526644.jpg"
+      ],
+      "description": "Хар лаа\n1 хайрцагтаа 3ш\nОрц:Дал модны лав\nАсах цаг:8-9цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571230,
+      "code": "ESPRESSO-ZOCHIL-571230",
+      "sourceSku": null,
+      "name": "Энергийн 5-р хүрдний лаа",
+      "priceMinor": 6000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571230",
+      "imageSources": [
+        "https://cdn.zochil.shop/d4ae188b-f6ef-4bf4-94f4-0572589e0397.jpg",
+        "https://cdn.zochil.shop/34cece3a-8a1c-4895-8e06-1586a25cb89f.jpg",
+        "https://cdn.zochil.shop/e63739ea-2038-4c2e-b27d-97d2ae1e1a46.jpg"
+      ],
+      "description": "Энергийн 5-р хүрдний лаа\n1 хайрцагтаа 3ш\nОрц:Дал модны лав\nАсах цаг:8-9цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571229,
+      "code": "ESPRESSO-ZOCHIL-571229",
+      "sourceSku": null,
+      "name": "Энергийн 4-р хүрдний лаа",
+      "priceMinor": 6000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571229",
+      "imageSources": [
+        "https://cdn.zochil.shop/420f9e14-17a9-4326-ab0d-39ab6d072a35.jpg",
+        "https://cdn.zochil.shop/5208329a-3a9a-4e9e-a4d7-d372de0e0dab.jpg",
+        "https://cdn.zochil.shop/880fe1f6-3ddd-4bdb-b797-0129e500353b.jpg"
+      ],
+      "description": "Энергийн 4-р хүрдний лаа\n1 хайрцагтаа 3ш\nОрц:Дал модны лав\nАсах цаг:8-9цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571228,
+      "code": "ESPRESSO-ZOCHIL-571228",
+      "sourceSku": null,
+      "name": "Энергийн 3-р хүрдний лаа",
+      "priceMinor": 6000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571228",
+      "imageSources": [
+        "https://cdn.zochil.shop/0222b77b-4ee7-47e7-97ea-e09e312a54fc.jpg",
+        "https://cdn.zochil.shop/dda9a18d-78e2-4ec7-8ddd-837454f53d44.jpg",
+        "https://cdn.zochil.shop/c9688d62-04a8-481a-80d4-e5a291726cf6.jpg"
+      ],
+      "description": "Энергийн 3-р хүрдний лаа\n1 хайрцагтаа 3ш\nОрц:Дал модны лав\nАсах цаг:8-9цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571227,
+      "code": "ESPRESSO-ZOCHIL-571227",
+      "sourceSku": null,
+      "name": "Энергийн 2-р хүрдний лаа",
+      "priceMinor": 6000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571227",
+      "imageSources": [
+        "https://cdn.zochil.shop/e9addc84-3a9d-43bc-8392-bbfbd2712658.jpg",
+        "https://cdn.zochil.shop/9ec68192-b56c-4d56-a325-c4994f85ce5f.jpg",
+        "https://cdn.zochil.shop/4bd8ee0a-9f9c-4819-b13a-58eeb6b3f1d9.jpg"
+      ],
+      "description": "Энергийн 2-р хүрдний лаа\n1 хайрцагтаа 3ш\nОрц:Дал модны лав\nАсах цаг:8-9цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571226,
+      "code": "ESPRESSO-ZOCHIL-571226",
+      "sourceSku": null,
+      "name": "Энергийн 1-р хүрдний лаа",
+      "priceMinor": 6000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571226",
+      "imageSources": [
+        "https://cdn.zochil.shop/e1550923-3411-4a0c-80df-e762ff61e0d2.jpg",
+        "https://cdn.zochil.shop/f8b60c1e-3e11-424d-9797-a707281a04cd.jpg",
+        "https://cdn.zochil.shop/983ea9bd-7aa0-4012-9edf-1093b512fe05.jpg"
+      ],
+      "description": "Энергийн 1-р хүрдний лаа\n1 хайрцагтаа 3ш\nОрц:Дал модны лав\nАсах цаг:8-9цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571225,
+      "code": "ESPRESSO-ZOCHIL-571225",
+      "sourceSku": null,
+      "name": "Энергийн 6-р хүрдний лаа",
+      "priceMinor": 6000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571225",
+      "imageSources": [
+        "https://cdn.zochil.shop/30e0c420-e7b6-4ff3-b6ff-5b01c3c95dba.jpg",
+        "https://cdn.zochil.shop/4298ff8f-d8fc-4d82-abdb-79c561865a0a.jpg",
+        "https://cdn.zochil.shop/8efc395a-81f0-43e9-9b18-77b623eead56.jpg"
+      ],
+      "description": "Энергийн 6-р хүрдний лаа\n1 хайрцагтаа 3ш\nОрц:Дал модны лав\nАсах цаг:8-9цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571224,
+      "code": "ESPRESSO-ZOCHIL-571224",
+      "sourceSku": null,
+      "name": "Энергийн 7-р хүрдний нарийн лаа",
+      "priceMinor": 6000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571224",
+      "imageSources": [
+        "https://cdn.zochil.shop/b0c2d69e-fcb6-4eb2-b623-feb72947dc44.jpg",
+        "https://cdn.zochil.shop/742b63ef-a79d-40d1-96cf-195a48998ccb.jpg",
+        "https://cdn.zochil.shop/d6472e13-c623-4edc-a650-d915a26e5370.jpg"
+      ],
+      "description": "Энергийн 7-р хүрдний лаа\n1 хайрцагтаа 3ш\nОрц:Дал модны лав\nАсах цаг:8-9цаг\nХэмжээ:21см\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571223,
+      "code": "ESPRESSO-ZOCHIL-571223",
+      "sourceSku": null,
+      "name": "Sunset candle",
+      "priceMinor": 6000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571223",
+      "imageSources": [
+        "https://cdn.zochil.shop/b381659b-9b0a-4337-a9e6-ce6715ed3469.jpg",
+        "https://cdn.zochil.shop/4f6dafd8-1768-43fe-9471-ad6effcfa1b6.jpg"
+      ],
+      "description": "Sunset candle\nОрц:Дал модны лав\nАсах цаг:18-20цаг\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571222,
+      "code": "ESPRESSO-ZOCHIL-571222",
+      "sourceSku": null,
+      "name": "Ocean candle",
+      "priceMinor": 6000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571222",
+      "imageSources": [
+        "https://cdn.zochil.shop/ecacb855-dd05-4802-bd95-f6d55ea4623d.jpg"
+      ],
+      "description": "Ocean candle\nОрц:Дал модны лав\nАсах цаг:18-20цаг\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571221,
+      "code": "ESPRESSO-ZOCHIL-571221",
+      "sourceSku": null,
+      "name": "Mindfulness candle",
+      "priceMinor": 6000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571221",
+      "imageSources": [
+        "https://cdn.zochil.shop/4216c274-6c37-4421-94d5-9f95bae6c704.jpg",
+        "https://cdn.zochil.shop/5ca3fc15-0407-4476-b0de-bcf3d36bae30.jpg"
+      ],
+      "description": "Manifesting candles\nОрц:Дал модны лав\nАсах цаг:18-20цаг\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 571219,
+      "code": "ESPRESSO-ZOCHIL-571219",
+      "sourceSku": null,
+      "name": "Earth candle",
+      "priceMinor": 6000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216871,
+      "categoryIds": [
+        216871
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "candles",
+      "sourceUrl": "https://espressomongolia.mn/products/216871/571219",
+      "imageSources": [
+        "https://cdn.zochil.shop/08b0f80d-415e-4e2b-9fd4-5deeeb037d5e.jpg",
+        "https://cdn.zochil.shop/952acbbf-ef1e-44f7-bb98-eaacbb98fd68.jpg"
+      ],
+      "description": "Earth candles\nОрц:Дал модны лав\nАсах цаг:18-20цаг\nХөвөн голтой, тортоггүй,химийн орцгүй"
+    },
+    {
+      "id": 570825,
+      "code": "ESPRESSO-ZOCHIL-570825",
+      "sourceSku": null,
+      "name": "Vertuo mug",
+      "priceMinor": 5800000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/570825",
+      "imageSources": [
+        "https://cdn.zochil.shop/535a91c6-cc13-4c61-8165-c381934eecbe.png"
+      ],
+      "description": "390ml"
+    },
+    {
+      "id": 570822,
+      "code": "ESPRESSO-ZOCHIL-570822",
+      "sourceSku": null,
+      "name": "View Bonbonnière капсулны сав",
+      "priceMinor": 9500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/570822",
+      "imageSources": [
+        "https://cdn.zochil.shop/5d3b79c6-a687-409c-ae8d-9f48623b8c38.png",
+        "https://cdn.zochil.shop/407d4264-bb23-4ebe-8b1c-8029f50616a6.jpg"
+      ],
+      "description": "Олон төрлийн капсул багтах том хэмжээтэй\nБагтаамж:\n50 original capsules\n25 vertuo capsules"
+    },
+    {
+      "id": 570810,
+      "code": "ESPRESSO-ZOCHIL-570810",
+      "sourceSku": null,
+      "name": "Affogato Dessert Bowls",
+      "priceMinor": 7000000,
+      "saleMinor": 6000000,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/570810",
+      "imageSources": [
+        "https://cdn.zochil.shop/7fbdc124-ee76-4719-966c-c605f3115f48.png",
+        "https://cdn.zochil.shop/7ed898ab-ee94-4bca-94fa-75eb363b7474.png"
+      ],
+      "description": "2ш"
+    },
+    {
+      "id": 570808,
+      "code": "ESPRESSO-ZOCHIL-570808",
+      "sourceSku": null,
+      "name": "Cappuccino Cups",
+      "priceMinor": 3500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/570808",
+      "imageSources": [
+        "https://cdn.zochil.shop/45bd5d66-7516-4577-9697-8c040bd5cd0c.png",
+        "https://cdn.zochil.shop/b1b9b4ca-191c-44a7-96dd-68aa2d0541b9.jpg",
+        "https://cdn.zochil.shop/c0a72ee0-f43b-4ce0-b2b7-6196eab52ba2.jpg"
+      ],
+      "description": ""
+    },
+    {
+      "id": 570805,
+      "code": "ESPRESSO-ZOCHIL-570805",
+      "sourceSku": null,
+      "name": "Festive Travel Mug",
+      "priceMinor": 8000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 217576,
+      "categoryIds": [
+        217576
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "accessories",
+      "sourceUrl": "https://espressomongolia.mn/products/217576/570805",
+      "imageSources": [
+        "https://cdn.zochil.shop/eecb0def-0c83-4fb5-bd14-945b3e989199.png",
+        "https://cdn.zochil.shop/617213b2-9c7f-4bbc-ac27-12c273d7c07e.jpg",
+        "https://cdn.zochil.shop/65f77779-cae5-4e1e-bf25-8f3fcc3d9488.jpg",
+        "https://cdn.zochil.shop/1740dd1b-f20d-499d-92b3-8b621a96bae8.jpg"
+      ],
+      "description": "400ml\n6.4in (H) x 3.3in (D)"
+    },
+    {
+      "id": 570793,
+      "code": "ESPRESSO-ZOCHIL-570793",
+      "sourceSku": null,
+      "name": "Volluto",
+      "priceMinor": 2500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216865,
+      "categoryIds": [
+        216865,
+        216867
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216865/570793",
+      "imageSources": [
+        "https://cdn.zochil.shop/be7caa52-0774-441f-85dd-e8c3f036b95b.png",
+        "https://cdn.zochil.shop/74f0ed67-5b9a-4275-b363-d5bfe7bde198.png"
+      ],
+      "description": "Жижиг капсул\n1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Round & Fruity\nХүч: 4\nУухад тохиромжтой хэмжээ: 40мл"
+    },
+    {
+      "id": 570102,
+      "code": "ESPRESSO-ZOCHIL-570102",
+      "sourceSku": null,
+      "name": "Scuro",
+      "priceMinor": 2500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216865,
+      "categoryIds": [
+        216865,
+        216867
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216865/570102",
+      "imageSources": [
+        "https://cdn.zochil.shop/8185b175-c76c-43d5-b567-8caa41a0e56c.png",
+        "https://cdn.zochil.shop/3dc656a8-5dda-4332-bb18-f704d27a6a59.png"
+      ],
+      "description": "Жижиг капсул\n1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Roasted & Balanced\nУухад тохиромжтой хэмжээ: 40мл"
+    },
+    {
+      "id": 570096,
+      "code": "ESPRESSO-ZOCHIL-570096",
+      "sourceSku": null,
+      "name": "Nicaragua",
+      "priceMinor": 2500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216865,
+      "categoryIds": [
+        216865,
+        216867
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216865/570096",
+      "imageSources": [
+        "https://cdn.zochil.shop/d335e9d0-791c-41d3-8dd8-f997ab136252.png",
+        "https://cdn.zochil.shop/30a06369-999d-4169-ab64-cdf2069562b4.png"
+      ],
+      "description": "Жижиг капсул\n1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Honey & Sweet Cereal\nХүч: 5"
+    },
+    {
+      "id": 570094,
+      "code": "ESPRESSO-ZOCHIL-570094",
+      "sourceSku": null,
+      "name": "Indonesia",
+      "priceMinor": 2500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216865,
+      "categoryIds": [
+        216865,
+        216867
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216865/570094",
+      "imageSources": [
+        "https://cdn.zochil.shop/498131de-66df-4d53-976c-81a50971c09d.png",
+        "https://cdn.zochil.shop/3882106f-3488-43e5-8174-ade1e7a393ce.png"
+      ],
+      "description": "Жижиг капсул\n1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Tobacco Leaves & Woody\nХүч: 8"
+    },
+    {
+      "id": 570093,
+      "code": "ESPRESSO-ZOCHIL-570093",
+      "sourceSku": null,
+      "name": "Venezia",
+      "priceMinor": 2500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216865,
+      "categoryIds": [
+        216865,
+        216867
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216865/570093",
+      "imageSources": [
+        "https://cdn.zochil.shop/90f24602-d150-402b-b9e7-41d67a583195.png",
+        "https://cdn.zochil.shop/e5b1ec21-c923-4263-b556-200da5cce2de.png"
+      ],
+      "description": "Жижиг капсул\n1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Balanced & Thick\nХүч: 8"
+    },
+    {
+      "id": 570091,
+      "code": "ESPRESSO-ZOCHIL-570091",
+      "sourceSku": null,
+      "name": "Napoli",
+      "priceMinor": 2500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216865,
+      "categoryIds": [
+        216865,
+        216867
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216865/570091",
+      "imageSources": [
+        "https://cdn.zochil.shop/f6e295a9-c206-42c2-9817-ee5148ca8fa5.png",
+        "https://cdn.zochil.shop/498d4af5-c03d-429d-9b43-6a5a24422084.png"
+      ],
+      "description": "Жижиг капсул\n1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Dark & Creamy\nХүч: 13"
+    },
+    {
+      "id": 570090,
+      "code": "ESPRESSO-ZOCHIL-570090",
+      "sourceSku": null,
+      "name": "Palermo Kazaar",
+      "priceMinor": 2500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216865,
+      "categoryIds": [
+        216865,
+        216867
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216865/570090",
+      "imageSources": [
+        "https://cdn.zochil.shop/4904be22-f824-4589-951d-0fde6d9528c5.png",
+        "https://cdn.zochil.shop/e753e6bb-7e30-4b35-9629-096f8096166c.png"
+      ],
+      "description": "Жижиг капсул\n1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Intense & Syrupy\nХүч: 12"
+    },
+    {
+      "id": 570089,
+      "code": "ESPRESSO-ZOCHIL-570089",
+      "sourceSku": null,
+      "name": "Ristretto",
+      "priceMinor": 2500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216865,
+      "categoryIds": [
+        216865,
+        216867
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216865/570089",
+      "imageSources": [
+        "https://cdn.zochil.shop/f33817ae-19c0-46bb-996c-2fa2ad7dad65.png",
+        "https://cdn.zochil.shop/c5acfd0e-4b53-4d7b-8163-4ae3f034ca34.png"
+      ],
+      "description": "Жижиг капсул\n1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Powerful & Contrasting\nХүч: 10"
+    },
+    {
+      "id": 570077,
+      "code": "ESPRESSO-ZOCHIL-570077",
+      "sourceSku": null,
+      "name": "Roma",
+      "priceMinor": 2500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216865,
+      "categoryIds": [
+        216865,
+        216867
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216865/570077",
+      "imageSources": [
+        "https://cdn.zochil.shop/d3fa88c4-15ae-4d6f-865b-fdd0ead5856c.png",
+        "https://cdn.zochil.shop/acdf1d56-4f82-4d2f-b04f-689900f1e9c0.png"
+      ],
+      "description": "Жижиг капсул\n1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Full & Balanced\nХүч: 8"
+    },
+    {
+      "id": 570075,
+      "code": "ESPRESSO-ZOCHIL-570075",
+      "sourceSku": null,
+      "name": "Livanto",
+      "priceMinor": 2500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216865,
+      "categoryIds": [
+        216865,
+        216867
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216865/570075",
+      "imageSources": [
+        "https://cdn.zochil.shop/74019356-66ce-48d5-8e80-e341b4a7e71a.png",
+        "https://cdn.zochil.shop/7d5440b3-c257-441f-8a22-1aaec5819cb1.png"
+      ],
+      "description": "Жижиг капсул\n1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Round & Balanced\nХүч: 6"
+    },
+    {
+      "id": 570071,
+      "code": "ESPRESSO-ZOCHIL-570071",
+      "sourceSku": null,
+      "name": "Paris Espresso",
+      "priceMinor": 2700000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216865,
+      "categoryIds": [
+        216865,
+        216867
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216865/570071",
+      "imageSources": [
+        "https://cdn.zochil.shop/f82f37ea-b381-4c07-88d5-627100be1c2c.png",
+        "https://cdn.zochil.shop/9c2e544f-bcf3-435a-ba7c-fff7fa24b673.png"
+      ],
+      "description": "Жижиг капсул\n1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Cereal & Citrus\nХүч: 6"
+    },
+    {
+      "id": 570069,
+      "code": "ESPRESSO-ZOCHIL-570069",
+      "sourceSku": null,
+      "name": "Stockholm Lungo",
+      "priceMinor": 2700000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216865,
+      "categoryIds": [
+        216865,
+        216867
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216865/570069",
+      "imageSources": [
+        "https://cdn.zochil.shop/7fa5e19e-7a63-4492-9d21-fbfa7719ee58.png",
+        "https://cdn.zochil.shop/3e711ef5-227f-422d-a62f-0d770d3ce611.png"
+      ],
+      "description": "Жижиг капсул\n1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Rich & Full Bodied\nХүч: 8"
+    },
+    {
+      "id": 570068,
+      "code": "ESPRESSO-ZOCHIL-570068",
+      "sourceSku": null,
+      "name": "Tokyo Lungo",
+      "priceMinor": 2700000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216867,
+      "categoryIds": [
+        216865,
+        216867
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216867/570068",
+      "imageSources": [
+        "https://cdn.zochil.shop/65f9475e-7f39-46c6-a998-3484565967fb.png",
+        "https://cdn.zochil.shop/9c7c088b-dec6-4d1f-bb0c-740593f4a6c1.png"
+      ],
+      "description": "Жижиг капсул\n1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Flowery & Complex\nХүч: 6"
+    },
+    {
+      "id": 570066,
+      "code": "ESPRESSO-ZOCHIL-570066",
+      "sourceSku": null,
+      "name": "Vienna Lungo",
+      "priceMinor": 2700000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216867,
+      "categoryIds": [
+        216865,
+        216867
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216867/570066",
+      "imageSources": [
+        "https://cdn.zochil.shop/24ca8480-3b90-42f2-b0f5-e3813ae86e04.png",
+        "https://cdn.zochil.shop/afdf5085-2660-4b77-a155-48756b261a59.png"
+      ],
+      "description": "Жижиг капсул\n1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Round & Smooth\nХүч: 6"
+    },
+    {
+      "id": 570065,
+      "code": "ESPRESSO-ZOCHIL-570065",
+      "sourceSku": null,
+      "name": "Shanghai Lungo",
+      "priceMinor": 2500000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216865,
+      "categoryIds": [
+        216865,
+        216867
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216865/570065",
+      "imageSources": [
+        "https://cdn.zochil.shop/ddcd9eff-c238-4cb6-9901-4d6078c0a095.png",
+        "https://cdn.zochil.shop/aaee4794-36db-4692-a2ae-1a23572c9a77.png"
+      ],
+      "description": "Жижиг капсул\n1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Fruitiness & Fine Acidity\nХүч: 5"
+    },
+    {
+      "id": 568515,
+      "code": "ESPRESSO-ZOCHIL-568515",
+      "sourceSku": null,
+      "name": "Double Espresso Chiaro",
+      "priceMinor": 3000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216901,
+      "categoryIds": [
+        216865,
+        216868,
+        216901
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216901/568515",
+      "imageSources": [
+        "https://cdn.zochil.shop/88766c38-691f-4765-92af-28dc16dea060.jpg"
+      ],
+      "description": "1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nХүч: 8"
+    },
+    {
+      "id": 568514,
+      "code": "ESPRESSO-ZOCHIL-568514",
+      "sourceSku": null,
+      "name": "Inizio",
+      "priceMinor": 3400000,
+      "saleMinor": null,
+      "soldOut": true,
+      "sourceCategoryId": 216900,
+      "categoryIds": [
+        216865,
+        216868,
+        216900
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216900/568514",
+      "imageSources": [
+        "https://cdn.zochil.shop/0f0a4073-47aa-4118-a451-175034953de2.jpg",
+        "https://cdn.zochil.shop/1cb25632-8057-4671-845c-8b31f0d5c7a0.png"
+      ],
+      "description": "1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Floral & Cereal\nХүч: 4"
+    },
+    {
+      "id": 568507,
+      "code": "ESPRESSO-ZOCHIL-568507",
+      "sourceSku": null,
+      "name": "Arondio",
+      "priceMinor": 3400000,
+      "saleMinor": 3000000,
+      "soldOut": false,
+      "sourceCategoryId": 216900,
+      "categoryIds": [
+        216865,
+        216868,
+        216900
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216900/568507",
+      "imageSources": [
+        "https://cdn.zochil.shop/14ab2ee8-0558-42d4-a492-fd3b62b5b17b.jpg",
+        "https://cdn.zochil.shop/06538ba7-c440-4ef0-aef8-f677fa7ddc44.png",
+        "https://cdn.zochil.shop/553e88cc-368d-4e7a-884e-3de90dd9ff76.png"
+      ],
+      "description": "1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Cereal & Mild\nХүч: 6"
+    },
+    {
+      "id": 568506,
+      "code": "ESPRESSO-ZOCHIL-568506",
+      "sourceSku": null,
+      "name": "Costa Rica",
+      "priceMinor": 3500000,
+      "saleMinor": 3400000,
+      "soldOut": false,
+      "sourceCategoryId": 216900,
+      "categoryIds": [
+        216865,
+        216868,
+        216900
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216900/568506",
+      "imageSources": [
+        "https://cdn.zochil.shop/00970fd6-c40c-4b04-a92c-ffe43122b6f9.jpg",
+        "https://cdn.zochil.shop/11277b9f-badb-487b-b480-38114c48e316.png"
+      ],
+      "description": "1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Malty & Sweet\nХүч: 7"
+    },
+    {
+      "id": 568496,
+      "code": "ESPRESSO-ZOCHIL-568496",
+      "sourceSku": null,
+      "name": "Stormio",
+      "priceMinor": 3700000,
+      "saleMinor": null,
+      "soldOut": true,
+      "sourceCategoryId": 216899,
+      "categoryIds": [
+        216865,
+        216868,
+        216899
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216899/568496",
+      "imageSources": [
+        "https://cdn.zochil.shop/7175847c-fb03-4238-bdfc-60da9b7cc05f.png",
+        "https://cdn.zochil.shop/6361a753-d98a-4a23-acf0-2dfff565b282.png",
+        "https://cdn.zochil.shop/1afa8801-8b8d-43a2-954d-1a1244029652.png"
+      ],
+      "description": "1 хайрцагтаа-10 ширхэг\nMade in Switzerland\nАмт: Rich & Strong\nХүч: 8"
+    },
+    {
+      "id": 568469,
+      "code": "ESPRESSO-ZOCHIL-568469",
+      "sourceSku": null,
+      "name": "Starbucks capsule 60ш",
+      "priceMinor": 15000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216898,
+      "categoryIds": [
+        216865,
+        216898
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216898/568469",
+      "imageSources": [
+        "https://cdn.zochil.shop/dc040b6c-7e55-4f62-8dfc-1f2c3e25886b.jpg"
+      ],
+      "description": "Nespresso кофе машинд таарах Starbucks жижиг капсул\n30ш SMOOTH CARAMEL хүч-5\n30ш CREAMY VANILLA хүч-5"
+    },
+    {
+      "id": 568465,
+      "code": "ESPRESSO-ZOCHIL-568465",
+      "sourceSku": null,
+      "name": "Starbucks capsule 60ш",
+      "priceMinor": 15000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216898,
+      "categoryIds": [
+        216865,
+        216898
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "coffee",
+      "sourceUrl": "https://espressomongolia.mn/products/216898/568465",
+      "imageSources": [
+        "https://cdn.zochil.shop/7a998457-9aea-41f9-801f-183545b6958f.png",
+        "https://cdn.zochil.shop/472dfe59-d5de-4070-a0f7-646f9c082de9.jpg",
+        "https://cdn.zochil.shop/e3a5caba-0122-47c6-832c-1372712f5a2b.png",
+        "https://cdn.zochil.shop/0a454290-62eb-41a9-a945-4a17f025ea9a.png",
+        "https://cdn.zochil.shop/1cf4d0f5-5c50-4cf4-ba09-f85b3efacadc.png"
+      ],
+      "description": "Nespresso кофе машинд таарах Starbucks жижиг капсул\n20ш COLOMBIA хүч-7\n20ш ESPRESSO ROAST хүч-11\n20ш HOUSE BLEND lungo хүч-8"
+    },
+    {
+      "id": 567620,
+      "code": "ESPRESSO-ZOCHIL-567620",
+      "sourceSku": null,
+      "name": "Essenzia Mini -Цагаан",
+      "priceMinor": 55000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216654,
+      "categoryIds": [
+        216653,
+        216654
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "machines",
+      "sourceUrl": "https://espressomongolia.mn/products/216654/567620",
+      "imageSources": [
+        "https://cdn.zochil.shop/63c7efde-42ca-485f-ae3b-6fac7056d061.png",
+        "https://cdn.zochil.shop/ed5b7d64-6026-4fe1-88a0-0dcf2456eace.png",
+        "https://cdn.zochil.shop/06a4b19a-7c1b-4917-b2fa-abf066453a38.png"
+      ],
+      "description": "✔️Украйн улсад үйлдвэрлэсэн （Шанхай хотын албан ёсны дэлгүүрээс ирсэн）\n✔️19 бар-н даралттай\n✔️40мл, 110мл-р кофе гарах тохиргоотой\n✔️Усны савны хэмжээ-600мл\n✔️9 минутын дараа автоматаар унтарна\n✔️Хэрэглэсэн капсулны савны багтаамж: 5-6ш\n✔️Хэмжээ:8.4см*22.4cм*33см"
+    },
+    {
+      "id": 567590,
+      "code": "ESPRESSO-ZOCHIL-567590",
+      "sourceSku": null,
+      "name": "Essenzia Mini -Саарал",
+      "priceMinor": 55000000,
+      "saleMinor": null,
+      "soldOut": false,
+      "sourceCategoryId": 216653,
+      "categoryIds": [
+        216653,
+        216654
+      ],
+      "unresolvedCategoryIds": [],
+      "group": "machines",
+      "sourceUrl": "https://espressomongolia.mn/products/216653/567590",
+      "imageSources": [
+        "https://cdn.zochil.shop/44ec60d5-a2c3-4bdb-9a09-b45a998f3e5d.png",
+        "https://cdn.zochil.shop/9f5c8fcd-0f59-440f-89db-1342fff06120.png",
+        "https://cdn.zochil.shop/8362f3ef-b8c5-4370-8107-c5e6bbc4301c.png"
+      ],
+      "description": "✔️Украйн улсад үйлдвэрлэсэн （Шанхай хотын албан ёсны дэлгүүрээс ирсэн）\n✔️19 бар-н даралттай\n✔️40мл, 110мл-р кофе гарах тохиргоотой\n✔️Усны савны хэмжээ-600мл\n✔️9 минутын дараа автоматаар унтарна\n✔️Хэрэглэсэн капсулны савны багтаамж: 9-11ш\n✔️Хэмжээ:8.4см*22.4cм*33см"
+    }
+  ],
+  "phone": "94252350",
+  "deliveryRule": "Хүргэлт захиалгын дарааллаас хамаарч 24 цагийн дотор танд хүргэгдэх болно."
+}
