@@ -66,7 +66,7 @@ summary::-webkit-details-marker { display: none; }
 .header-search input { flex: 1 1 200px; min-width: 0; }
 .mobile-nav { display: none; }
 
-.hero { background: radial-gradient(ellipse at 2% 16%, #fff8f1 0%, transparent 58%), linear-gradient(113deg, var(--cream) 30%, #f7dbc8 100%); overflow: hidden; padding-block: clamp(35px, 5vw, 68px); }
+.hero { background: radial-gradient(ellipse at 2% 16%, #fff8f1 0%, transparent 58%), linear-gradient(113deg, var(--cream) 30%, #f7dbc8 100%); overflow: hidden; padding-block: clamp(35px, 5vw, 68px) clamp(53px, 5vw, 68px); }
 .hero-inner { display: grid; grid-template-columns: .91fr 1.09fr; align-items: center; gap: clamp(16px, 4vw, 58px); }
 .hero-copy { position: relative; z-index: 1; padding-block: 22px; }
 .hero-kicker { color: #815143; font-size: .76rem; letter-spacing: .09em; text-transform: uppercase; margin-bottom: 23px; display: flex; align-items: center; gap: 10px; }
@@ -91,6 +91,27 @@ summary::-webkit-details-marker { display: none; }
 .hero-caption:hover { transform: translateY(-4px); }
 .hero-caption strong { display: block; color: var(--dark-accent); margin-top: 3px; }
 .hero-flourish { position: absolute; top: -23px; left: 6%; color: var(--terracotta); font-size: 3.45rem; line-height: 1; text-shadow: 0 2px #fff3e5; pointer-events: none; }
+.hero-fox-trail {
+  --fox-width: clamp(55px, 7vw, 88px);
+  position: absolute;
+  inset: auto 4.3% -47px 0;
+  height: 57px;
+  overflow: hidden;
+  pointer-events: none;
+}
+.hero-fox-track {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: end;
+  transform: translateX(calc(100% - var(--fox-width) - 6px));
+}
+.hero-fox {
+  width: var(--fox-width);
+  height: auto;
+  transform: scaleX(-1);
+  filter: drop-shadow(0 3px 4px #6a3b2e25);
+}
 
 .section-heading { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 12px; margin-bottom: 21px; }
 .text-link { display: inline-flex; width: fit-content; align-items: center; gap: 7px; font-size: .86rem; font-weight: 600; line-height: 1.4; color: #873e2d; }
@@ -247,11 +268,22 @@ input, select { min-width: 0; width: 100%; min-height: 42px; border-radius: 2px;
 
 @keyframes rise { from { opacity: 0; transform: translateY(11px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes float { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(6px) rotate(7deg); } }
+@keyframes fox-cross {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(100% - var(--fox-width) - 6px)); }
+}
+@keyframes fox-bound {
+  0%, 100% { transform: scaleX(-1) translateY(0) rotate(-2deg); }
+  42% { transform: scaleX(-1) translateY(-9px) rotate(4deg); }
+  70% { transform: scaleX(-1) translateY(-4px) rotate(1deg); }
+}
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
   .hero-copy { animation: rise .56s ease-out both; }
   .hero-visual { animation: rise .64s .07s ease-out both; }
   .hero-flourish { animation: float 4s ease-in-out 2; }
+  .hero-fox-track { animation: fox-cross 4.4s .35s ease-in-out both; }
+  .hero-fox { animation: fox-bound .44s .35s ease-in-out 10; }
   @supports (animation-timeline: view()) {
     .category-card, .story-copy, .community-grid { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 30%; }
   }
@@ -297,7 +329,7 @@ input, select { min-width: 0; width: 100%; min-height: 42px; border-radius: 2px;
   .header-actions .icon-btn { min-width: 32px; min-height: 32px; }
   .header-actions .icon-btn svg { width: 19px; height: 19px; }
   .header-actions .account-icon { display: none; }
-  .hero { padding-block: 22px 27px; }
+  .hero { padding-block: 22px 53px; }
   .hero-inner, .story-inner, .gift-layout, .detail-grid, .checkout-grid { grid-template-columns: 1fr; }
   .hero-copy { padding: 0; }
   .hero h1 { font-size: clamp(2.55rem, 10.1vw, 4rem); }
@@ -307,6 +339,7 @@ input, select { min-width: 0; width: 100%; min-height: 42px; border-radius: 2px;
   .hero-caption { font-size: .68rem; gap: 6px; }
   .hero-inset { border-width: 4px; }
   .hero-flourish { font-size: 2.8rem; top: -12px; }
+  .hero-fox-trail { --fox-width: 62px; bottom: -40px; height: 44px; }
   .section-heading { margin-bottom: 13px; }
   .category-grid, .product-grid, .gift-results .product-grid, .community-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .category-grid { row-gap: 10px; }

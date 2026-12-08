@@ -104,6 +104,11 @@ export function Home({ actions }: { actions: ShopActions }): ReactElement {
             <img className="hero-inset" src="/art/keepsake.webp" alt="Үнэгтэй хавтастай хүүхдийн дурсамжийн ном" width="1250" height="1250" />
             {giftSet && <a className="hero-caption" href={productLink(giftSet)}><span>{giftSet.name}<strong>{money(giftSet.sale ?? giftSet.price ?? 0)}</strong></span><IconArrowUpRight size={20} /></a>}
             <span className="hero-flourish" aria-hidden="true">✦</span>
+            <div className="hero-fox-trail" aria-hidden="true">
+              <div className="hero-fox-track">
+                <img className="hero-fox" src="/art/fox.webp" alt="" width="256" height="137" />
+              </div>
+            </div>
           </div>
         </div>
       </section>
