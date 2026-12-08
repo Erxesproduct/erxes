@@ -1,6 +1,7 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import catalog from '../data/catalog.json' with { type: 'json' };
 import { cartUnitPrice } from '../src/cart-pricing.mjs';
+import { quotedFee } from '../src/delivery.mjs';
 
 const byId = new Map(catalog.products.map((product) => [product.id, product]));
 
@@ -8,7 +9,10 @@ interface DeliveryZone {
   id: string;
   name: string;
   fee: number;
-  freeFrom?: number;
+  freeFrom?: number | null;
+  freeAbove?: number | null;
+  minimum?: number | null;
+  note?: string;
 }
 
 interface Request extends IncomingMessage {
@@ -34,13 +38,15 @@ function httpsUrl(value: unknown): URL | undefined {
 }
 
 function zoneList(): DeliveryZone[] {
+  if (!process.env.SETSEN_DELIVERY_ZONES) return catalog.delivery;
   const parsed: unknown = JSON.parse(process.env.SETSEN_DELIVERY_ZONES ?? '[]');
   if (!Array.isArray(parsed)) throw new Error('Invalid delivery options');
   return parsed.map((zone: unknown) => {
     if (!isRecord(zone) || typeof zone.id !== 'string' || !zone.id
       || typeof zone.name !== 'string' || !zone.name || !isMinor(zone.fee)
-      || (zone.freeFrom !== undefined && !isMinor(zone.freeFrom))) throw new Error('Invalid delivery option');
-    return { id: zone.id, name: zone.name, fee: zone.fee, freeFrom: zone.freeFrom };
+      || (zone.freeFrom !== undefined && !isMinor(zone.freeFrom))
+      || (zone.minimum !== undefined && !isMinor(zone.minimum))) throw new Error('Invalid delivery option');
+    return { id: zone.id, name: zone.name, fee: zone.fee, freeFrom: zone.freeFrom, minimum: zone.minimum };
   });
 }
 
@@ -64,7 +70,8 @@ export default async function commerce(request: Request, response: ServerRespons
   const merchant = httpsUrl(process.env.SETSEN_CHECKOUT_API_URL);
   const paymentOrigin = httpsUrl(process.env.SETSEN_CHECKOUT_ORIGIN)?.origin;
   const credential = process.env.SETSEN_CHECKOUT_API_TOKEN;
-  const ready = Boolean(merchant && paymentOrigin && credential);
+  const approvedZones = process.env.SETSEN_DELIVERY_ZONES;
+  const ready = Boolean(merchant && paymentOrigin && credential && approvedZones);
   let zones: DeliveryZone[];
   try {
     zones = zoneList();
@@ -81,7 +88,7 @@ export default async function commerce(request: Request, response: ServerRespons
     send(response, 405, { error: 'Зөвшөөрөгдөөгүй хүсэлт.' });
     return;
   }
-  if (!merchant || !paymentOrigin || !credential || !zones.length) {
+  if (!merchant || !paymentOrigin || !credential || !approvedZones || !zones.length) {
     send(response, 503, { error: 'Төлбөр, хүргэлтээ дэлгүүрээс баталгаажуулна уу.' });
     return;
   }
@@ -109,7 +116,11 @@ export default async function commerce(request: Request, response: ServerRespons
       return { sourceProductId: row.id, quantity: row.quantity, expectedUnitPriceMinor: unit };
     });
     const subtotalMinor = lines.reduce((total, item) => total + item.quantity * item.expectedUnitPriceMinor, 0);
-    const deliveryFeeMinor = zone.freeFrom !== undefined && subtotalMinor >= zone.freeFrom ? 0 : zone.fee;
+    const deliveryFeeMinor = quotedFee(zone, subtotalMinor);
+    if (deliveryFeeMinor === null) {
+      send(response, 400, { error: 'Сагсны дүн сонгосон бүсийн хүргэлтийн доод хэмжээнд хүрээгүй байна.' });
+      return;
+    }
     try {
       const result = await fetch(merchant, {
         method: 'POST',

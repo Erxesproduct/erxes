@@ -142,6 +142,23 @@ def category_tree(nodes, root=None):
         yield from category_tree(node.get('children', []), parent)
 
 
+def published_delivery(shop):
+    for zone in shop.get('delivery_options', []):
+        if not zone.get('delivery_title') or zone.get('delivery_price') is None:
+            continue
+        note = plain_text(zone.get('delivery_description'))
+        minimum = re.search(r'(\d+)\s*төгрөгөөс дээш', note, re.IGNORECASE)
+        limit = integer_minor(zone['delivery_price_limit']) if zone.get('delivery_price_limit') else None
+        yield {
+            'id': f'published-{zone["id"]}',
+            'name': zone['delivery_title'],
+            'fee': integer_minor(zone['delivery_price']),
+            'freeAbove': limit or None,
+            'minimum': int(minimum[1]) * 100 + 1 if minimum else None,
+            'note': note,
+        }
+
+
 def convert(item, roots, bestseller, new_ids):
     product_id = int(item['id'])
     name = item['name'].strip()
@@ -218,6 +235,7 @@ def export(snapshot):
         'bestsellers': ranks,
         'heritage': HERITAGE,
         'localImages': [int(name.split('.')[0]) for name, _, _ in to_save],
+        'delivery': list(published_delivery(shop)),
         'shop': {key: shop[key] for key in ('name', 'phone', 'email', 'facebook_url', 'instagram_url')},
     }
     (ROOT / 'data' / 'catalog.json').write_text(json.dumps(catalog, separators=(',', ':'), ensure_ascii=False) + '\n', encoding='utf-8')

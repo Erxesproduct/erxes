@@ -24,7 +24,7 @@ Run `python scripts/draw-art.py` to recreate the Mongolian themed WebP illustrat
 
 ## Checkout and orders
 
-Customers can review and copy a cart inquiry for Messenger, then check orders through the merchant's existing customer account. The source checkout is disabled. Hosted checkout activates when the merchant provides the authorized HTTPS order service and an approved delivery fee table.
+Customers can review and copy a cart inquiry for Messenger, then check orders through the merchant's existing customer account. The current official checkout uses the cart on the merchant's domain. The redesign shows an estimate using the zones and rates from the public store. Its hosted checkout activates when the merchant supplies an authorized HTTPS order service and an approved delivery fee table.
 
 Set these variables in the server deployment environment.
 
@@ -33,7 +33,7 @@ Set these variables in the server deployment environment.
 | `SETSEN_CHECKOUT_API_URL` | Merchant-owned HTTPS endpoint for creating a checkout session |
 | `SETSEN_CHECKOUT_API_TOKEN` | Server-only credential for that endpoint |
 | `SETSEN_CHECKOUT_ORIGIN` | HTTPS origin allowed for the checkout URL returned to the user |
-| `SETSEN_DELIVERY_ZONES` | JSON array of approved zones, with `id`, `name`, integer `fee` and optional integer `freeFrom` in MNT minor units |
+| `SETSEN_DELIVERY_ZONES` | JSON array of approved zones, with `id`, `name`, integer `fee` and optional integers `minimum` and `freeFrom` in MNT minor units |
 | `SETSEN_SITE_URL` | Canonical public origin, when it differs from the production Vercel URL |
 
 The checkout route validates quantities, product IDs, prices and the configured delivery zone on the server. It submits source IDs, minor-unit totals, a QPay payment preference, an eBarimt receipt preference, and an `Idempotency-Key` to the authorized merchant service. The service must verify current inventory, eligible delivery addresses and effective prices, honor idempotency, and respond with an HTTPS `checkoutUrl`. The hosted checkout handles account verification, payment confirmation, order administration, order tracking and fiscal receipt issuance. Provider credentials belong in the merchant service's protected environment. Test the complete workflow with an approved test order before making the payment button available to customers.

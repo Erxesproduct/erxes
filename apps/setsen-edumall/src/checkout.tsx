@@ -3,12 +3,16 @@ import { Button } from 'erxes-ui/components/button';
 import { IconArrowLeft, IconArrowRight, IconBrandMessenger, IconCopy, IconMinus, IconPhone, IconPlus, IconShoppingBag, IconX } from '@tabler/icons-react';
 import { cartLines, money, officialOrders, productLink, shop, source, type Cart } from './catalog';
 import { ProductImage } from './components';
+import { quotedFee } from './delivery.mjs';
 
 interface DeliveryZone {
   id: string;
   name: string;
   fee: number;
-  freeFrom?: number;
+  freeFrom?: number | null;
+  freeAbove?: number | null;
+  minimum?: number | null;
+  note?: string;
 }
 
 interface CommerceOptions {
@@ -26,12 +30,12 @@ export function Checkout({ cart, change }: { cart: Cart; change: (id: number, de
   const lines = cartLines(cart);
   const subtotal = lines.reduce((sum, line) => sum + line.quantity * line.unit, 0);
   const zone = config?.zones.find((entry) => entry.id === zoneId);
-  const fee = zone ? (zone.freeFrom !== undefined && subtotal >= zone.freeFrom ? 0 : zone.fee) : undefined;
+  const fee = zone ? quotedFee(zone, subtotal) : null;
   const summary = [
     'Setsen Edumall — Бараа лавлах',
     ...lines.map(({ product, quantity, unit }) => `${product.name} (#${product.id}): ${quantity} × ${money(unit)}`),
     `Барааны дүн: ${money(subtotal)}`,
-    ...(zone && fee !== undefined ? [`Хүргэлт: ${zone.name}, ${money(fee)}`] : []),
+    ...(zone && fee !== null ? [`Хүргэлт: ${zone.name}, ${money(fee)}`] : []),
     'Үлдэгдэл, хүргэлт, төлбөрийн мэдээллийг баталгаажуулж өгнө үү.',
   ].join('\n');
 
@@ -110,8 +114,10 @@ export function Checkout({ cart, change }: { cart: Cart; change: (id: number, de
             {Boolean(config?.zones.length) && <label>Хүргэлтийн бүс<select value={zoneId} onChange={(event) => setZoneId(event.currentTarget.value)}>
               <option value="">Бүсээ сонгоно уу</option>{config?.zones.map((entry) => <option key={entry.id} value={entry.id}>{entry.name}</option>)}
             </select></label>}
-            {fee !== undefined && <><div className="total"><span>Хүргэлтийн төлбөр</span><strong>{money(fee)}</strong></div><div className="total"><span>Нийт</span><strong>{money(subtotal + fee)}</strong></div></>}
-            {config?.enabled && <Button className="button red" disabled={!zone || pending} onClick={begin}>{pending ? 'Түр хүлээнэ үү…' : 'Төлбөр рүү шилжих'} <IconArrowRight size={18} /></Button>}
+            {zone?.note && <p className="muted filter-help">{zone.note}</p>}
+            {zone && fee === null && <p role="status">Барааны дүн хүргэлтийн доод хэмжээнд хүрээгүй байна. Салбараас авах боломжийг лавлаарай.</p>}
+            {fee !== null && <><div className="total"><span>Хүргэлтийн төлбөр</span><strong>{money(fee)}</strong></div><div className="total"><span>{config?.enabled ? 'Нийт' : 'Урьдчилсан нийт'}</span><strong>{money(subtotal + fee)}</strong></div></>}
+            {config?.enabled && <Button className="button red" disabled={fee === null || pending} onClick={begin}>{pending ? 'Түр хүлээнэ үү…' : 'Төлбөр рүү шилжих'} <IconArrowRight size={18} /></Button>}
             {error && <p role="alert">{error}</p>}
             <p>Жагсаалтаа дэлгүүрт илгээж үлдэгдэл, хүргэлт, төлбөрийг баталгаажуулаарай.</p>
             <div className="checkout-actions">
@@ -123,6 +129,7 @@ export function Checkout({ cart, change }: { cart: Cart; change: (id: number, de
           </div>
         </div>
       ) : <div className="empty"><IconShoppingBag size={38} /><p>Сагс хоосон байна.</p><a className="button red" href="/products">Тоглоом үзэх <IconArrowRight size={18} /></a></div>}
+      {!lines.length && config?.zones.map((entry) => <p className="filter-help" key={entry.id}>{entry.name} · Хүргэлт {money(entry.fee)}{entry.note && <><br />{entry.note}</>}</p>)}
       <div className="checkout-links"><a className="text-link" href={officialOrders}>Миний захиалгын төлөв <IconArrowRight size={17} /></a><a className="text-link" href={`${source}/shopping-cart`}>Албан ёсны дэлгүүрийн сагс</a><a className="text-link" href={`tel:+976${shop.phone}`}><IconPhone size={17} /> 8808 5945</a></div>
     </section>
   );
