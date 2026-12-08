@@ -19,3 +19,4 @@ Open `http://127.0.0.1:4195`. Vercel builds and serves the same static `dist` ap
 ## Manual steps
 
 - [1.1 Import categories, products and prices](docs/catalog-import.md)
+- [1.2 Configure QPay](docs/qpay.md)
